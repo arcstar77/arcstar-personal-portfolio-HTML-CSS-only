@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Showcase Website</title>
+    
+    <!-- 1. LINK TO GOOGLE FONTS (Optional but recommended in the brief) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Monoton&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Anton+SC&display=swap" rel="stylesheet">
+
+    <!-- 2. LINK TO YOUR CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- === HEADER SECTION (Logo & Navigation) === -->
+    <header>
+        <div class="logo">
+            <!-- Change this text to your Name or Brand Name -->
+            <h1>Portfolio</h1>
+        </div>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+        <label for="nav-toggle" class="hamburger-menu" aria-label="Toggle navigation">
+            &#9776;
+        </label>
+        <nav>
+            <ul>
+                <!-- Links to jump to sections -->
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Work</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- === MAIN CONTENT CONTAINER === -->
+    <main>
+
+        <!-- SECTION 1: HERO (Introduction) -->
+        <section id="hero" class="hero-section">
+            <video playsinline autoplay muted loop id="hero-background-video">
+                <source src="Bck/3D Black Geometric Abstract Background animated cool loop.mp4" type="video/mp4">
+                Browser Anda tidak mendukung tag video.
+            </video>
+            <div class="hero-content">
+                <!-- Short & Catchy Title -->
+                <h2>Hello, I'm <span class="highlight">Fachri</span></h2>
+                <p>A passionate Web Developer.</p>
+                <p>Welcome to my personal showcase.</p>
+                <!-- Call to Action Button -->
+                <a href="#portfolio" class="btn">See My Work</a>
+            </div>
+        </section>
+
+        <!-- SECTION 2: ABOUT (Bio) -->
+        <section id="about" class="container">
+            <h3>About Me</h3>
+            <div class="about-grid">
+                <!-- Place your photo here (use a real image path) -->
+                <img src="Doc/MYXJ_20251002113728220_save.jpg" alt="Profile Picture" class="profile-pic">
+                
+                <div class="about-text">
+                    <p>
+                        I'm Muhammad Fachri Rachmatullah, a web developer passionate about transforming visual concepts into responsive and functional digital experiences. I adhere to the principles of user-centered design, ensuring that every project I work on is not only efficient on the code side, but also easily accessible and understandable for every visitor.
+                    </p>
+                    <p>
+                        <strong>My Skills:</strong> HTML, CSS, JavaScript, Python, C++.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: PORTFOLIO / GALLERY -->
+        <section id="portfolio" class="container">
+            <h3>My Projects / Gallery</h3>
+            
+            <div class="project-grid">
+                
+                <div class="card">
+                    <img src="Doc/Screenshot 2025-12-16 082736.png" alt="Project 1">
+                    <div class="card-info">
+                        <h4>Using the Bootstrap Framework</h4>
+                        <input type="checkbox" id="expand-card-1" class="card-expander">
+                        <div class="description-container">
+                            <p class="short-desc">Pengembangan halaman web responsif dan mobile-first menggunakan Bootstrap untuk konsistensi desain yang cepat.</p>
+                            <p class="full-desc">
+                                Proyek ini fokus pada implementasi grid system dan komponen Bootstrap 5. Tujuannya adalah memastikan website memiliki konsistensi desain dan berfungsi sempurna di berbagai ukuran layar (mobile, tablet, desktop).
+                            </p>
+                        </div>
+                        <label for="expand-card-1" class="read-more-btn"></label>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="Doc/Screenshot 2025-12-16 083201.png" alt="Project 2">
+                    <div class="card-info">
+                        <h4>Create a Simple Python OpenCV Program.</h4>
+                        <input type="checkbox" id="expand-card-2" class="card-expander">
+                        <div class="description-container">
+                            <p class="short-desc">Program Python sederhana untuk pemrosesan citra dasar, memanfaatkan library OpenCV.</p>
+                            <p class="full-desc">
+                                Mengimplementasikan filter dasar, deteksi tepi, dan manipulasi citra sederhana. Ini adalah studi kasus untuk memahami bagaimana OpenCV bekerja dengan data visual.
+                            </p>
+                        </div>
+                        <label for="expand-card-2" class="read-more-btn"></label>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="Doc/Screenshot 2025-12-16 082851.png" alt="Project 3">
+                    <div class="card-info">
+                        <h4>Make a Simple Radar Sensor With Ultrasonic</h4>
+                        <input type="checkbox" id="expand-card-3" class="card-expander">
+                        <div class="description-container">
+                            <p class="short-desc">Implementasi sensor jarak ultrasonik yang dihubungkan ke mikrokontroler untuk mensimulasikan pembacaan radar sederhana.</p>
+                            <p class="full-desc">
+                                Proyek perangkat keras ini melibatkan pemrograman mikrokontroler (misalnya Arduino) dan visualisasi data jarak untuk pemetaan area terbatas, menunjukkan dasar-dasar IOT dan real-time data processing.
+                            </p>
+                        </div>
+                        <label for="expand-card-3" class="read-more-btn"></label>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="Doc/Screenshot 2025-12-16 082636.png" alt="Project 4">
+                    <div class="card-info">
+                        <h4>Recreate My Mikrotik Login Page</h4>
+                        <input type="checkbox" id="expand-card-4" class="card-expander">
+                        <div class="description-container">
+                            <p class="short-desc">Rekreasi kustomisasi halaman login Mikrotik Hotspot menggunakan HTML, CSS, dan JavaScript.</p>
+                            <p class="full-desc">
+                                Tujuannya adalah branding yang lebih personal. Proyek ini melibatkan penanganan variabel Mikrotik dan memastikan halaman login tetap fungsional sambil memberikan tampilan modern dan unik.
+                            </p>
+                        </div>
+                        <label for="expand-card-4" class="read-more-btn"></label>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="Doc/Screenshot 2025-12-16 084856.png" alt="Project 5">
+                    <div class="card-info">
+                        <h4>I Made a Mouse Gesture Feature for My AI Assistant.</h4>
+                        <input type="checkbox" id="expand-card-5" class="card-expander">
+                        <div class="description-container">
+                            <p class="short-desc">Pengembangan fitur interaksi AI asisten yang memungkinkan kontrol mouse menggunakan gestur tangan yang ditangkap oleh kamera.</p>
+                            <p class="full-desc">
+                                Menggunakan library computer vision untuk melacak gerakan tangan, memungkinkan pengguna mengontrol kursor dan mengeksekusi perintah tanpa menyentuh mouse fisik.
+                            </p>
+                        </div>
+                        <label for="expand-card-5" class="read-more-btn"></label>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="Doc/Screenshot 2025-12-16 085009.png" alt="Project 6">
+                    <div class="card-info">
+                        <h4>I Make a Super Advanced and Cool AI Like Jarvis</h4>
+                        <input type="checkbox" id="expand-card-6" class="card-expander">
+                        <div class="description-container">
+                            <p class="short-desc">Pembuatan asisten suara berbasis AI (seperti Jarvis) yang dapat memahami perintah lisan dan mengeksekusi tugas tertentu di komputer.</p>
+                            <p class="full-desc">
+                                Proyek ini mengintegrasikan Speech-to-Text(STT) dan Text-to-Speech(TTS) API, memungkinkan asisten memberikan feedback suara yang realistis dan menjalankan perintah sistem (membuka aplikasi, mencari info, dll.).
+                            </p>
+                        </div>
+                        <label for="expand-card-6" class="read-more-btn"></label>
+                    </div>
+                </div>
+
+                <!-- Add more cards if you want! -->
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- === FOOTER SECTION === -->
+    <footer>
+        <p>&copy; 2025 Fachri. Built with HTML & CSS.</p>
+        <div class="social-links">
+            <!-- Add your real links here -->
+            <a href="https://www.instagram.com/m_fach121?igsh=MTFscGxzcTd3NDcweg==">Instagram</a> | <a href="https://www.linkedin.com/in/muhammad-fachri-6ba6ab322">LinkedIn</a> | <a href="https://github.com/arcstar77">GitHub</a>
+        </div>
+    </footer>
+
+</body>
+</html>
